@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<!-- 命名空间要和对应的 Mapper 接口全类名一致 -->
+<mapper namespace="com.lab_demo.mapper.InterviewStudentMapper">
+
+    <!-- queryInterviewResult 方法映射，id 要和接口里的方法名一致 -->
+    <select id="queryInterviewResult" resultType="com.lab_demo.bean.Admin">
+        SELECT * FROM interview_student -- 这里假设关联的表是 interview_result，需按实际表名、字段调整
+        WHERE student_name = #{studentname}
+    </select>
+</mapper>

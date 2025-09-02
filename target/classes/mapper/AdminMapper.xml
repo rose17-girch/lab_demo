@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.lab_demo.mapper.AdminMapper">
+    <!--
+        1. 扫描所有的dao接口的实现，加入到ioc容器中
+        2. 这里dao接口，就是mapper接口
+    -->
+
+    <!--    配置 findAdminById-->
+    <select id="findAdminById" resultType="com.lab_demo.bean.Admin">
+        select * from admin where id = #{id}
+    </select>
+    <!--  elect * from `monster` where id = #{id} 注意: 不是单引号处理 -->
+</mapper>
